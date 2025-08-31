@@ -1,0 +1,17 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Estudiantes</title>
+<body style="font-family:system-ui;max-width:900px;margin:40px auto">
+<h1>Notas</h1>
+<p>Los >= 15 se resaltan.</p>
+<table border="1" cellpadding="6" cellspacing="0">
+  <thead><tr><th>#</th><th>Nombre</th><th>Nota</th></tr></thead>
+  <tbody>
+    {{#each students}}
+      <tr {{#if (gt nota 15)}}style="background:#ffe9a8"{{/if}}>
+        <td>{{@index}}</td>
+        <td>{{nombre}}</td>
+        <td>{{nota}}</td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>
+</body></html>
